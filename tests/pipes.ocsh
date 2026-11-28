@@ -1,0 +1,3 @@
+# Test d'intégration : nécessite les modules pipes et substitution.
+say bonjour -> wc -c
+say resultat=$(expr 2 + 3)
