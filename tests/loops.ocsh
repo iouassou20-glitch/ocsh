@@ -1,0 +1,19 @@
+# Tests while, for et if
+n=0
+while test $n -lt 3
+do
+    say tour $n
+    n=$(expr $n + 1)
+done
+
+for f in a b c
+do
+    newfile $f.txt
+done
+
+if test -f a.txt
+then
+    say ok
+else
+    say ko
+fi

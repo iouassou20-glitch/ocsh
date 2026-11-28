@@ -1,0 +1,7 @@
+# Démonstration courte du module d'Ayman.
+export NOM=Ayman
+say Bonjour ${NOM}
+say '$NOM'
+say "$NOM"
+ls /inexistant
+say code=$?
