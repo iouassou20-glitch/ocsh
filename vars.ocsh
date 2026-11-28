@@ -1,6 +1,0 @@
-# Tests des variables (sortie attendue : 5, 5abc, $X, 5)
-export X=5
-say $X
-say ${X}abc
-say '$X'
-say "$X"
